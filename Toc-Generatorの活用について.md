@@ -1,4 +1,8 @@
-以下のように目次を修正する。
+目次を修正したい場合、下記のように修正する。  
+修正すると、プルリクエストを作ったタイミングでGithubActionsが実行され、プルリクエストが生成される。  
+サンプル：
+- https://github.com/mabubu0203/Curriculum-Vitae/pull/11
+- https://github.com/mabubu0203/Curriculum-Vitae/pull/12
 
 変更前
 ```markdown
@@ -16,6 +20,6 @@
 # 職務経歴書
 
 <!-- START doctoc -->
-<!-- param::title::'**目次**':: -->
+<!-- param::title::**目次**:: -->
 <!-- END doctoc -->
 ```
